@@ -1,7 +1,8 @@
 {
     "name": "shmaml",
+    "type": "commonjs",
     "description": "Parse `.ini` files into JSON objects. Support lists.",
-    "version": "0.0.3",
+    "version": "0.0.4",
     "license": "MIT",
     "main": "./index.js",
     "author": "Taitu Lizenbaum <taitu.dev@gmail.com>",
@@ -20,10 +21,10 @@
         "postversion": "git push && git push --tags"
     },
     "devDependencies": {
-        "eslint": "6.4.0",
-        "mocha": "6.2.0",
-        "chai": "4.2.0",
-        "chai-as-promised": "7.1.1"
+        "eslint": "9.39.1",
+        "mocha": "11.7.5",
+        "chai": "5.3.3",
+        "chai-as-promised": "7.1.2"
     },
     "keywords": [
         "ini",
